@@ -21,8 +21,8 @@ from pathlib import Path
 import pooch
 
 ROOT = Path(__file__).resolve().parent
-DATA_URL = "TODO"  # set when the archive is uploaded
-DATA_SHA256 = "TODO"
+DATA_URL = "https://www.eradiate.eu/data/eradiate-training-20261202-data.zip"
+DATA_SHA256 = "cee11543f1240df7563434d83c1953893a0012c215c3d41b2176e99edb3299d3"
 
 
 def extract(force: bool):
