@@ -14,5 +14,7 @@ dependencies:
     - jupyterlab
     - netcdf4
     - osmnx
+    - pooch
     - pyproj
     - seaborn
+    - tqdm
