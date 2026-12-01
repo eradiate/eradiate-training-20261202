@@ -1,0 +1,19 @@
+__pycache__/
+*~
+.DS_Store
+
+# Slides of the notebooks: generated locally, not versioned
+*/slides/
+.vscode/
+
+# osmnx download cache
+cache/
+
+# Frascati reflectance maps: shipped separately
+nighttime/frascati_reflectance/
+
+# Data archive: built with the data-archive skill, uploaded separately
+eradiate-training-20261202-data.zip
+
+# Training data: downloaded with download_data.py
+/data/

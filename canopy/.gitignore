@@ -1,0 +1,4 @@
+data/
+*.nc
+prep/cache/
+__pycache__/

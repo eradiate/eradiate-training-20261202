@@ -1,0 +1,13 @@
+result_global.nc
+*.ppr.nc
+*_delta_m.prt.nc
+result_global_phase*.nc
+result_global_highres.nc
+result_global_grouped.nc
+result_global_soft.nc
+result_global_meancc.nc
+result_global_meancc_scaled.nc
+result_global_era5*.nc
+
+# Variants of the notebook (cloud cover treatments, resolution, no delta-M): local only
+global_simulation_*.ipynb
